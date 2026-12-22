@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 7.731,
+  "time": 6.872,
   "errors": [],
   "tasks": [
     {
@@ -131,7 +131,7 @@
           "rows": 213290
         }
       },
-      "time": 6.259,
+      "time": 5.552,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -326,13 +326,13 @@
         "scheme": "file",
         "title": "Dados Sífilis Congênita",
         "stats": {
-          "hash": "29b0bc8ad66800c76a579a596545b57c",
-          "bytes": 5709715,
+          "hash": "cf7cada379629c315c5d2a9452f5d8f5",
+          "bytes": 5727021,
           "fields": 16,
-          "rows": 35148
+          "rows": 35255
         }
       },
-      "time": 1.373,
+      "time": 1.224,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -510,7 +510,7 @@
           "rows": 0
         }
       },
-      "time": 0.069,
+      "time": 0.067,
       "scope": [
         "hash-count-error",
         "byte-count-error",
