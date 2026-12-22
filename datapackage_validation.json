@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 13.13,
+  "time": 7.731,
   "errors": [],
   "tasks": [
     {
@@ -125,13 +125,13 @@
         "scheme": "file",
         "title": "Dados de Sífilis Adquirida",
         "stats": {
-          "hash": "9aff93b8545a69ce12a66bdfbfe60e18",
-          "bytes": 24749669,
+          "hash": "5fc9ea1878ca42dc4ece14033f02b469",
+          "bytes": 24948489,
           "fields": 12,
-          "rows": 211604
+          "rows": 213290
         }
       },
-      "time": 10.661,
+      "time": 6.259,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -332,7 +332,7 @@
           "rows": 35148
         }
       },
-      "time": 2.304,
+      "time": 1.373,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -510,7 +510,7 @@
           "rows": 0
         }
       },
-      "time": 0.121,
+      "time": 0.069,
       "scope": [
         "hash-count-error",
         "byte-count-error",
